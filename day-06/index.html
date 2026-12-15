@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration</title>
+</head>
+<body>
+    <h1>STUDENT RSGISRATION FORM</h1>
+    <P>Kindly fill in this form to get registered</P>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student details</legend>
+            <p>
+              <label for="Full name">Full name:</label>
+              <input type="full name" id="full name " name="full name" required placeholder="Jasmine Withmore">
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="jasminewithmore45@gmail.com">
+            </p>
+            <p>
+                <label for="password">Password:</label>
+                <input type="paasword" id="password" name="password" required placeholder="********" maxlength="8">
+            </p>
+            <p>
+                <label for="dob">Date of birth:</label>
+                <input type="date" id="dob" name="dob" required placeholder="dd/mm/yy" start="1990-01-01" end="2022-01-01">
+            </p>
+            <p>
+                <label for="Gender">Gender:</label><br>
+                <label for="male">Male:</label>
+                <input type="radio" id="male" name="gender" value="male" required><br>
+                <label for="female">Female:</label>
+                <input type="radio" id="female" name="gender" value="female" required><br>
+                <label for="prefer not to say">Prefer not to say:</label>
+                <input type="radio" id="prefer not to say" name="gender" value="prefer not to say">
+             </p>
+        </fieldset>
+        <fieldset>
+            <legend>Course selection</legend>
+            <label for="select cousre">Select course:</label>
+            <select name="..select course.." id="..select course.." required>
+                <option value="select course">..Select course..</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <legend>Area of interset</legend>
+           <p>
+               <label for="html">HTML</label>
+               <input type="checkbox" id="hmtl" name="area of interest" required><br>
+               <label for="css">CSS</label>
+               <input type="checkbox" id="css" name="area of interest" required><br>
+               <label for="javascript">JAVASCRIPT</label>
+               <input type="checkbox" id="javascript" name="area of interest" required>
+             </p>
+        </fieldset>
+        <fieldset>
+            <legend>Additional information</legend>
+            <p>
+               <label for="message">Meassage:</label>
+               <textarea name="meassage" id="message" placeholder="Enter your text here..."></textarea>
+            </p>
+        </fieldset>    
+        <p>
+            <button type="submit">Submit form</button>
+            <button type="reset">Reset form</button>
+        </p>
+
+    </form>
+</body>
+</html>

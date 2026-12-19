@@ -1,0 +1,38 @@
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+
+.heading {
+    color: purple;
+}
+
+.heading {
+    color: orange;
+
+}
+
+
+body {
+    color: turquoise;
+    font-family: Arial, sans-serif;
+    border: 10px solid blue;
+}
+
+
+
+/* CSS SPECIALITY SCORES */
+/* Element selector : h1 = 0,0,0,1 */
+/* Class selector : .heading = 0,0,1,0 */
+/* ID selsctor : #title= 0,1,0,0 */
+/* Class selector : .heading = 0,0,1,0 */
+/* body element = 0,0,1,0 */  
+
+
